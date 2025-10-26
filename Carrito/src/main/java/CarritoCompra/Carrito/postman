@@ -1,0 +1,37 @@
+Usuarios:
+
+POST http://localhost:8080/api/usuarios — crear usuario.
+
+GET http://localhost:8080/api/usuarios — listar todos.
+
+GET http://localhost:8080/api/usuarios/{id} — obtener por id.
+
+PUT http://localhost:8080/api/usuarios/{id} — actualizar.
+
+DELETE http://localhost:8080/api/usuarios/{id} — eliminar.
+
+POST http://localhost:8080/api/usuarios/login — login (body { "correo": "...", "password": "..." }).
+
+Productos:
+
+POST http://localhost:8080/api/productos — crear producto.
+
+GET http://localhost:8080/api/productos — listar.
+
+GET http://localhost:8080/api/productos/{id} — obtener.
+
+PUT http://localhost:8080/api/productos/{id} — actualizar.
+
+DELETE http://localhost:8080/api/productos/{id} — eliminar.
+
+Pedidos:
+
+POST http://localhost:8080/api/pedidos — crear pedido (si no hay fecha, se pone la fecha actual).
+
+GET http://localhost:8080/api/pedidos — listar.
+
+GET http://localhost:8080/api/pedidos/{id} — obtener.
+
+PUT http://localhost:8080/api/pedidos/{id} — actualizar.
+
+DELETE http://localhost:8080/api/pedidos/{id} — eliminar.
